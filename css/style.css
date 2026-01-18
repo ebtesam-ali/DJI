@@ -1,0 +1,1002 @@
+* {
+    margin: 0;
+    font-family: 'Exo', sans-serif;
+    line-height: 1.5;
+    /* background-color: brown; */
+    color: #333;
+    padding-top: 0.1px;
+    box-sizing: border-box;
+}
+
+.body {
+    background-color: #f7f5ff;
+
+}
+
+a,
+span {
+    display: inline-block;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+
+
+
+.container {
+    width: 100%;
+    margin: auto;
+    position: relative;
+    /* background-color: #f7f5ff; */
+
+}
+
+.float {
+    float: left;
+}
+
+.float-right {
+    float: right;
+}
+
+.clear-fix {
+    clear: both;
+}
+
+
+/*  Navbar  */
+
+.navbar {
+    width: 100%;
+    /* background-color: blue; */
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 9999;
+    background-color: #f5f3ff;
+    border-bottom-style: solid;
+    border-color: #ddd6ff;
+    border-bottom-width: 1px;
+}
+
+.nav {
+    width: 85%;
+    margin: auto;
+    padding: 16px 24px;
+    position: relative;
+}
+
+.web-icon .img {
+    width: 40px;
+    height: 40px;
+    background-color: #8e51ff;
+    position: relative;
+    border-radius: 8px;
+    margin-right: 8px;
+}
+
+.web-icon .img img {
+    width: 70%;
+    position: absolute;
+    left: 15%;
+    top: 15%;
+}
+
+.navbar .logo span {
+    font-weight: 700;
+    font-size: 24px;
+}
+
+.nav-items {
+    margin: auto;
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translate(0px, -50%);
+    visibility: hidden;
+}
+
+.nav-items ul {
+    list-style-type: none;
+    /* margin-right: 48px; */
+}
+
+.nav-items li {
+    margin-right: 32px;
+    position: relative;
+}
+
+.nav-items li a {
+    color: #333;
+    transition: all 0.5s;
+
+}
+
+
+.nav-items li a::before {
+    content: "";
+    width: 100%;
+    height: 0.5px;
+    background-color: #8e51ff;
+    position: absolute;
+    top: 100%;
+    transform: translate(-100%);
+    opacity: 0;
+    transition: all 0.5s;
+}
+
+.nav-items li a:hover {
+    color: #8e51ff;
+}
+
+.nav-items li a:hover::before {
+    opacity: 1;
+    transform: translate(0%);
+}
+
+
+/* Hero */
+
+.hero {
+    width: 85%;
+    margin: auto;
+    background-color: white;
+    /* padding: 100px 0px 96px; */
+}
+
+.hero .content {
+    /* width: 85%; */
+    margin: auto;
+    padding: 176px 0px 96px;
+
+}
+
+.hero .child {
+    width: 100%;
+    position: relative;
+}
+
+.hero .child .offer {
+    font-weight: 700;
+    font-size: 14px;
+    border-radius: 14px;
+    background-color: #a684ff;
+    position: absolute;
+    left: 40px;
+    top: 40px;
+    padding: 4px 12px;
+    z-index: 5;
+
+}
+
+.hero .child .img {
+    /* padding: 20px; */
+    border: rgb(209, 213, 220) solid 2px;
+    border-radius: 24px;
+    position: relative;
+    /* width: 85%; */
+}
+
+.hero .content .child .img img {
+    padding: 20px;
+    border-radius: 24px;
+
+}
+
+.first-det {
+    margin-bottom: 32px;
+}
+
+.padges-parent {
+    margin-bottom: 16px;
+}
+
+.details {
+    padding: 80px 0px;
+}
+
+.padge {
+    display: inline-block;
+    background-color: #a684ff;
+    border-radius: 14px;
+    color: white;
+    font-size: 14px;
+    padding: 4px 12px;
+    margin-right: 12px;
+}
+
+.padge span {
+    margin: 0;
+}
+
+.details h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin: 0px 0px 16px;
+}
+
+.details h1 span {
+    color: #8e51ff;
+}
+
+.first-det p {
+    margin: 0;
+    padding: 0;
+}
+
+.price {
+    margin: 32px 0px;
+}
+
+.price .spans {
+    margin-bottom: 16px;
+}
+
+.price .spans span {
+    margin-right: 16px;
+}
+
+.spans .span1 {
+    font-weight: 700;
+    font-size: 36px;
+}
+
+.spans .span2 {
+    text-decoration: line-through;
+    font-size: 24px;
+}
+
+.spans .span3 {
+    color: #e7000b;
+    font-weight: 700;
+    font-size: 14px;
+    border-radius: 14px;
+    padding: 4px 12px;
+    background-color: #ffe2e2;
+}
+
+.details .buttons {
+    margin-top: 64px;
+}
+
+.details .buttons button {
+    font-weight: 700;
+    font-size: 18px;
+    border-radius: 50px;
+    text-align: center;
+    padding: 16px 32px;
+    width: 100%;
+    transition: all 0.2s;
+}
+
+.details .buttons button:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.child .details .buttons img {
+    margin-right: 12px;
+    display: inline-block;
+    width: 22.5px;
+    height: 18px;
+}
+
+.but1 {
+    background-color: #8e51ff;
+    margin-bottom: 16px;
+    border-color: #8e51ff;
+    color: white;
+}
+
+.but2 {
+    background-color: white;
+    border: solid 2px rgb(209, 213, 220);
+    border-radius: 14px;
+
+}
+
+
+/* comparison  */
+
+.phy {
+    width: 85%;
+    margin: auto;
+    position: relative;
+}
+
+.bg-container {
+    background-color: rgb(247, 245, 255);
+}
+
+.comparison {
+    /* width: 85%; */
+    padding: 80px 0px;
+    margin: auto;
+    position: relative;
+}
+
+
+.comparison table {
+    padding: 0px 24px;
+    width: 100%;
+    min-width: 800px;
+}
+
+
+.txt-center {
+    text-align: center;
+}
+
+.comparison .title {
+    margin-bottom: 64px;
+}
+
+.comparison .title h2 {
+    margin-top: 0;
+    margin-bottom: 16px;
+    font-weight: 700;
+    font-size: 36px;
+}
+
+.comparison .title h2 span {
+    color: #8e51ff;
+}
+
+.comparison .title p {
+    font-size: 20px;
+    margin: 0;
+}
+
+.comparison .table1 {
+    width: 100%;
+    margin: auto;
+    padding: 32px;
+    border: solid#d1d5dc 1.6px;
+    /* background-color: aqua; */
+    border-width: 2px;
+    border-radius: 24px;
+    overflow-x: auto;
+    background-color: white;
+
+}
+
+.comparison .table1 table {
+    width: 100%;
+    border-collapse: collapse;
+    border-spacing: 2px;
+    text-align: center;
+}
+
+.comparison .table1 tr {
+    border-bottom-style: solid;
+    border-bottom-width: 2px;
+    border-bottom-color: #d1d5dc;
+}
+
+.comparison .table1 table thead tr th {
+    font-weight: 60px;
+    font-size: 18px;
+    padding: 24px;
+}
+
+.comparison .table1 table thead tr th.txt-left {
+    text-align: left;
+}
+
+
+.comparison .table1 table thead .span2 {
+    font-weight: 500;
+    font-size: 14px;
+
+}
+
+.comparison .table1 table td {
+    font-weight: 500px;
+    padding: 16px;
+    box-sizing: content-box;
+    position: relative;
+    min-width: 170px;
+
+}
+
+.comparison .table1 table td .img {
+    margin-right: 8px;
+    display: inline-block;
+    width: 20px;
+    height: 16px;
+}
+
+.comparison .table1 table tbody {
+    font-weight: 500;
+
+}
+
+.comparison .table1 table tbody tr td span.true {
+    background-color: #8e51ff;
+    border-radius: 24px;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 4px 12px;
+    color: white;
+    text-align: center;
+
+}
+
+.txt-red {
+    color: red;
+}
+
+.bold-span {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.comparison .table1 table tbody tr td span.x {
+    color: red;
+}
+
+
+
+.comparison .table1 table tbody span .img {
+    margin-right: 4px;
+    display: inline-block;
+    width: 17.5px;
+}
+
+.comparison .table1 table tbody span.pri {
+    font-weight: 700;
+    color: #8e51ff;
+    font-size: 24px;
+}
+
+.comparison .table1 table .td2 {
+    background-color: oklch(94.3% .029 294.588);
+}
+
+.comparison .table1 table thead tr th.td2 {
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+}
+
+
+.comparison .table1 table .td1 {
+    width: 250px;
+}
+
+.comparison .table1 table tfoot tr td.txt-left {
+    text-align: left;
+}
+
+.comparison .table1 table tfoot tr td {
+    border-bottom-style: hidden;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 24px 16px;
+
+}
+
+.comparison .table1 table tfoot tr td.td2 {
+    border-bottom-left-radius: 16px;
+    border-bottom-right-radius: 16px;
+}
+
+.comparison .winner {
+    margin-top: 48px;
+    text-align: center;
+    position: relative;
+    padding-bottom: 80px;
+}
+
+.comparison .winner .win {
+    text-align: center;
+    padding: 16px 32px;
+    background-color: white;
+    border: oklch(92.8% .006 264.531) solid 1px;
+    border-radius: 16px;
+    width: 30%;
+    margin: auto;
+    min-width: 350px;
+}
+
+.comparison .winner .win p {
+    color: #00a63e;
+    font-size: 14px;
+}
+
+.comparison .winner .win p.bold {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.container .comparison .winner .win .img {
+    width: 30px;
+    height: 24px;
+    margin-right: 12px;
+    padding-top: 10px;
+}
+
+
+
+
+/*  Reviews  */
+
+.reviews {
+    width: 85%;
+    margin: auto;
+    background-color: white;
+    padding: 80px 0px;
+
+}
+
+.reviews .title {
+    margin-bottom: 64px;
+    /* min-width: 430px; */
+}
+
+.reviews .title h2 {
+    margin-top: 0;
+    margin-bottom: 16px;
+    font-weight: 700;
+    font-size: 36px;
+}
+
+.reviews .title h2 span {
+    color: #8e51ff;
+}
+
+.reviews .title p {
+    font-size: 20px;
+    margin: 0;
+}
+
+.rev {
+    /* width: 85%; */
+    margin: auto;
+    position: relative;
+}
+
+
+.reviews .rev .rate-content {
+    padding: 32px;
+    border: solid 2px oklch(92.8% .006 264.531);
+    border-radius: 24px;
+    text-align: center;
+    
+
+}
+
+.reviews .rev .rate-content span {
+    margin-bottom: 8px;
+    font-size: 60px;
+    font-weight: bold;
+}
+
+.stars {
+    margin-top: 4px;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.stars .img {
+    margin-right: 4px;
+    display: inline-block;
+    width: 25px;
+}
+
+.reviews .rev .rate-content p {
+    font-weight: 500;
+}
+
+.reviews .rev .rate-content .vote {
+    margin-bottom: 16px;
+    text-align: center;
+    margin: auto
+}
+
+.reviews .rev .rate-content .vote .bg {
+    background-color: oklch(92.8% .006 264.531);
+    border-radius: 24px;
+    height: 12px;
+    margin-right: 12px;
+    width: 70%;
+    margin-top: 10px;
+}
+
+.reviews .rev .rate-content .vote .bg .yellow {
+    background-color: goldenrod;
+    border-radius: 24px;
+    height: 12px;
+    width: 78%;
+
+}
+
+.reviews .rev .rate-content .vote span {
+    font-size: 14px;
+    width: 24px;
+    font-weight: 500;
+    margin-right: 12px;
+    margin-top: 5px;
+}
+
+.reviews .rev .rate-content .recomend {
+    margin-top: 32px;
+    padding-top: 24px;
+    border-top-style: solid;
+    border-top-width: 1px;
+    border-color: rgb(209, 213, 219);
+}
+
+.reviews .rev .rate-content .recomend .recomend-content {
+    text-align: center;
+    padding: 0px 24px;
+}
+
+.reviews .rev .rate-content .recomend .recomend-content .bold {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.reviews .rev .rate-content .recomend .recomend-content .sm {
+    font-size: 14px;
+}
+
+.reviews .rev .rate-content .recomend .scnd {
+    padding-left: 50px;
+}
+
+.reviews .rev .customer {
+    width: 100%;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.reviews .rev .customer .say {
+    margin-bottom: 24px;
+    padding: 32px;
+    border: solid 2px oklch(92.8% .006 264.531);
+    border-radius: 24px;
+    text-align: left;
+}
+
+.reviews .rev .customer .say p {
+    margin-bottom: 16px;
+    font-size: 18px;
+}
+
+.reviews .rev .customer .say .person-details {
+    width: 63%;
+}
+
+.reviews .rev .customer .say .person-details .imgg {
+    margin-right: 16px;
+}
+
+.reviews .rev .customer .say .person-details .stars .img {
+    width: 18px;
+}
+
+.reviews .rev .customer .say .person-details .imgg img {
+    width: 56px;
+    height: 56px;
+    border: solid 2px #8e51ff;
+    border-radius: 50%;
+}
+
+.customer .say .person .verify span {
+    padding: 4px 12px;
+    color: rgb(93, 14, 192);
+    background-color: rgb(237, 233, 254);
+    font-weight: 600;
+    font-size: 12px;
+    border-radius: 24px;
+}
+
+.customer .say .person .verify p {
+    font-size: 14px;
+    margin-top: 4px;
+    text-align: right;
+}
+
+.customer .but {
+    padding-top: 32px;
+    text-align: center;
+}
+
+.customer button {
+    color: white;
+    font-weight: 600;
+    font-size: 16px;
+    border: 2px solid #8e51ff;
+    border-radius: 24px;
+    padding: 12px 32px;
+    background-color: #8e51ff;
+    transition: all;
+}
+
+.customer button:hover {
+    background-color: white;
+    color: #8e51ff;
+    cursor: pointer;
+}
+
+
+/*  Setup  */
+
+.setup {
+    width: 85%;
+    margin: auto;
+    background-color: #f7f5ff;
+    padding: 80px 0px;
+    text-align: center;
+}
+
+.setup .setup-content {
+    margin: auto;
+    padding: 0px 24px;
+}
+
+.setup .title {
+    margin-bottom: 64px;
+}
+
+.setup .title h2 {
+    margin-top: 0;
+    margin-bottom: 16px;
+    font-weight: 700;
+    font-size: 36px;
+}
+
+.setup .title h2 span {
+    color: #8e51ff;
+}
+
+.setup .title p {
+    font-size: 20px;
+    margin: 0;
+}
+
+.card-container  {
+        width: 100%;
+
+}
+
+
+.card {
+    padding: 24px;
+    margin-top: 32px;
+    text-align: left;
+    border: solid rgb(229, 231, 235) 2px;
+    background-color: white;
+    border-radius: 16px;
+    position: relative;
+    transition: all;
+
+}
+
+.card:hover img {
+    transform: scale(1.05);
+
+}
+
+.card .offer {
+    font-weight: 700;
+    font-size: 14px;
+    border-radius: 14px;
+    background-color: rgb(0, 187, 167);
+    position: absolute;
+    left: 40px;
+    top: 40px;
+    padding: 4px 12px;
+    z-index: 5;
+}
+
+/* .scnd-card,
+.thrd-card,
+.frth-card {
+    margin-left: 35px;
+} */
+
+.scnd-card .offer {
+
+    background-color: rgb(0, 201, 80);
+
+}
+
+.thrd-card .offer {
+    background-color: rgb(0, 184, 219);
+
+}
+
+.frth-card .offer {
+
+    background-color: rgb(255, 105, 0);
+
+}
+
+.card img {
+    border-radius: 16px;
+}
+
+.card .images {
+    margin-bottom: 24px;
+}
+
+.card h3 {
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.card p {
+    margin-bottom: 16px;
+    text-align: left;
+}
+
+.card .but {
+    padding-bottom: 64px;
+}
+
+.card .but span {
+
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.card .but button {
+    padding: 8px 16px;
+    color: white;
+    background-color: #8e51ff;
+    border-color: #8e51ff;
+    border-radius: 24px;
+    transition: all;
+
+}
+
+.card .but button:hover {
+    cursor: pointer;
+}
+
+.setup .button {
+    margin-top: 48px;
+    text-align: center;
+}
+
+.setup .button button {
+    color: rgb(112, 8, 231);
+    font-weight: 600;
+    padding: 16px 24px;
+    border: solid 2px #8e51ff;
+    border-radius: 32px;
+    background-color: white;
+    font-size: 16px;
+    transition: all;
+}
+
+.setup .button button:hover {
+    background-color: #8e51ff;
+    color: white;
+    cursor: pointer;
+}
+
+
+
+/*  foot  */
+.footer {
+    background-color: rgb(16, 24, 40);
+    color: white;
+    padding: 64px 0px 32px;
+}
+
+.foot-content {
+    width: 100%;
+    margin: auto;
+    padding: 0px 24px;
+}
+
+.footer .foot-content .about .about-child ul{
+    padding-left: 0px;
+}
+
+.footer .foot-content .about .about-child {
+    width: 100%;
+    margin-bottom: 48px;
+}
+
+.footer .foot-content .about .about-child .web-icon span {
+    font-weight: 700;
+    font-size: 24px;
+    color: white;
+}
+
+.footer .foot-content .about .about-child .web-icon,
+.footer .foot-content .about .about-child p {
+    margin-bottom: 24px;
+    color: white;
+}
+
+.footer .foot-content .about .about-child span.social-icon {
+    width: 40px;
+    margin-right: 16px;
+    text-align: center;
+    background-color: rgb(30, 41, 57);
+    border-radius: 8px;
+    transition: all;
+}
+
+.footer .foot-content .about .about-child span.social-icon img {
+    width: 60%;
+    padding-top: 5px;
+    margin: auto;
+}
+
+.footer .foot-content .about .about-child .socials .first:hover {
+    background-color: rgb(75, 75, 211);
+}
+
+.footer .foot-content .about .about-child .socials .scnd:hover {
+    background-color: rgb(126, 187, 231);
+}
+
+.footer .foot-content .about .about-child .socials .thrd:hover {
+    background-color: rgb(176, 87, 87);
+}
+
+.footer .foot-content .about .about-child .socials .frth:hover {
+    background-color: rgb(169, 3, 3);
+}
+
+.footer .foot-content .about .about-child h3 {
+    margin-bottom: 24px;
+    font-size: 18px;
+    font-weight: 600;
+    color: white;
+    /* padding-left: 40px; */
+}
+
+.footer .foot-content .about .about-child ul {
+    list-style-type: none;
+}
+
+.footer .foot-content .about .about-child ul li a {
+    margin-bottom: 12px;
+    color: rgb(153, 161, 175);
+    transition: all;
+}
+
+.footer .foot-content .about .about-child ul li a:hover {
+    color: white;
+}
+
+.footer .foot-content .rights {
+    padding-top: 32px;
+    border-top-width: 1px;
+    border-top-style: solid;
+    border-color: oklch(27.8% .033 256.848);
+    position: relative;
+}
+
+.footer .foot-content .rights p {
+    font-size: 14px;
+    color: white;
+    padding: 10px 0px 24px;
+}
+
+.footer .foot-content .rights .paypals .img img {
+    height: 16px;
+}
+
+
+.footer .foot-content .rights .paypals .img {
+    margin-right: 24px;
+    background-color: white;
+    padding: 12px;
+    border-radius: 8px;
+}
